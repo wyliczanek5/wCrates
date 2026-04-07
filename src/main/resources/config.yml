@@ -1,0 +1,25 @@
+# wCrates Configuration
+
+# MySQL database settings
+database:
+  host: "localhost"
+  port: 3306
+  name: "wcrates"
+  username: "root"
+  password: "password"
+  pool-size: 10
+
+# General messages
+messages:
+  prefix: "<gradient:#ff6600:#ffcc00><bold>wCrates</bold></gradient> <dark_gray>» <gray>"
+  no-permission: "<red>You don't have permission to do that."
+  no-keys: "<red>You need a key to open this crate!"
+  crate-opened: "<green>You opened <gold>{crate}</gold> and won <gold>{reward}</gold>!"
+  key-received: "<green>You received <gold>{amount}x</gold> key for <gold>{crate}</gold>!"
+  inventory-full: "<red>Your inventory is full! The reward was dropped on the ground."
+  crate-set: "<green>Crate <gold>{crate}</gold> has been placed at your target block."
+  crate-removed: "<green>Crate location removed."
+  reload: "<green>Configuration reloaded successfully."
+  player-not-found: "<red>Player not found."
+  crate-not-found: "<red>Crate <gold>{crate}</gold> doesn't exist."
+

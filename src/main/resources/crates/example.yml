@@ -1,0 +1,72 @@
+# Display name shown in messages and GUI
+display-name: "<gradient:#ff6600:#ffcc00><bold>Legendary Crate</bold></gradient>"
+
+# Block type used as the crate
+block-type: ENDER_CHEST
+
+# Key item configuration
+key:
+  material: TRIPWIRE_HOOK
+  name: "<gold><bold>Legendary Key"
+  lore:
+    - ""
+    - "<gray>Right-click on a <gold>Legendary Crate"
+    - "<gray>to open it!"
+    - ""
+  glow: true
+
+# Hologram displayed above the crate (ArmorStand based)
+hologram:
+  enabled: false
+  lines:
+    - "<gradient:#ff6600:#ffcc00><bold>Legendary Crate</bold></gradient>"
+    - "<gray>Right-click to preview"
+
+# Animation settings
+animation:
+  duration: 4
+  sound: ENTITY_PLAYER_LEVELUP
+  particle: FIREWORK
+
+# Rewards list — each reward has a weight (higher = more common)
+rewards:
+  diamond_sword:
+    weight: 10
+    display-name: "<aqua>Diamond Sword"
+    type: ITEM
+    material: DIAMOND_SWORD
+    amount: 1
+    name: "<aqua><bold>Legendary Blade"
+    lore:
+      - ""
+      - "<gray>A powerful blade"
+      - "<gold>★ Legendary"
+    enchantments:
+      sharpness: 5
+      unbreaking: 3
+
+  money_1000:
+    weight: 30
+    display-name: "<green>$1,000"
+    type: COMMAND
+    command: "eco give {player} 1000"
+    icon: GOLD_INGOT
+
+  diamond_set:
+    weight: 5
+    display-name: "<light_purple>Full Diamond Set"
+    type: ITEM
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    name: "<light_purple><bold>Legendary Chestplate"
+    enchantments:
+      protection: 4
+      unbreaking: 3
+
+  experience:
+    weight: 50
+    display-name: "<yellow>30 Levels"
+    type: COMMAND
+    command: "xp set {player} 30 levels"
+    icon: EXPERIENCE_BOTTLE
+

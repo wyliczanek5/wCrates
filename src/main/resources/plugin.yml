@@ -1,0 +1,24 @@
+name: wCrates
+version: '${version}'
+
+main: dev.wyliczanek.wcrates.WCrates
+api-version: '1.21'
+load: POSTWORLD
+
+authors: [ wyliczanek5 ]
+
+description: Crate rewards system with animations and MySQL storage
+
+commands:
+  crate:
+    description: Main wCrates command
+    usage: /crate <subcommand>
+    aliases: [crates, wcrates]
+
+permissions:
+  wcrates.admin:
+    description: Admin commands (give, set, remove, reload)
+    default: op
+  wcrates.use:
+    description: Basic commands (preview, keys, open crates)
+    default: true
